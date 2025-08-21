@@ -1,0 +1,27 @@
+[package]
+name = "rustlax"
+version = "0.2.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[profile.dev.package.rustlax]
+opt-level = 2
+debug = 0
+
+[profile.dev]
+debug-assertions = false
+strip = true
+
+[profile.release]
+debug-assertions = false
+strip = true
+opt-level = 0
+lto = false  # Disable Link Time Optimization
+
+[dependencies]
+dumper = { path = "dumper"}
+litcrypt2 = "0.1.2"
+getopts = "0.2"
+
+[build-dependencies]
+static_vcruntime = "2.0"

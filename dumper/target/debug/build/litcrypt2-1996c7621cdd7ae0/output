@@ -1,0 +1,1 @@
+cargo:rustc-env=SECRET_ENV=Shhhhhh

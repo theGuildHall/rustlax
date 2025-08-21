@@ -1,0 +1,11 @@
+C:\Users\Jon\Documents\rustlax-new\rustlax\dumper\target\debug\deps\os_info-d422ffcdc60033c9.d: C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\lib.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\mod.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\winapi.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\bitness.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\info.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\os_type.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\version.rs
+
+C:\Users\Jon\Documents\rustlax-new\rustlax\dumper\target\debug\deps\libos_info-d422ffcdc60033c9.rmeta: C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\lib.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\mod.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\winapi.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\bitness.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\info.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\os_type.rs C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\version.rs
+
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\lib.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\mod.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\windows\winapi.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\bitness.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\info.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\os_type.rs:
+C:\Users\Jon\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.12.0\src\version.rs:
